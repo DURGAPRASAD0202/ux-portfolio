@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MedSync – Accessibility Healthcare UI/UX Case Study</title>
+  <meta name="description" content="MedSync: An accessibility-focused healthcare and caregiver coordination app designed for elderly patients."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/medsync.css"/>
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Back link -->
+  <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+  <!-- Case Study Header -->
+  <header class="case-header">
+    <div class="case-tag">Mobile App – Accessibility & Healthcare</div>
+    <h1 class="case-title">MedSync</h1>
+    <p class="case-sub">An accessibility-first healthcare and caregiver coordination app designed to help elderly patients track medication, schedule doctor visits, and maintain seamless communication with family and doctors.</p>
+    <div class="case-meta">
+      <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">UI/UX Researcher & Designer</span></div>
+      <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, Adobe XD</span></div>
+      <div class="meta-item"><span class="meta-label">Core Focus</span><span class="meta-val">Accessibility (WCAG 2.1)</span></div>
+      <div class="meta-item"><span class="meta-label">Type</span><span class="meta-val">Mobile App</span></div>
+    </div>
+  </header>
+
+  <!-- Interactive App Simulator -->
+  <section class="simulator-section">
+    <div class="simulator-label">Interactive Prototype</div>
+    <div class="simulator-wrapper">
+      <!-- Phone Shell -->
+      <div class="phone-shell">
+        <div class="phone-notch"></div>
+        <div class="phone-screen" id="app-screen">
+
+          <!-- Screen: Today's Tasks -->
+          <div class="app-screen active" id="screen-tasks">
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons"><span>▌▌▌</span><span>WiFi</span><span>🔋</span></div>
+            </div>
+            
+            <div class="app-header">
+              <div class="user-info">
+                <div class="user-avatar">👴</div>
+                <div>
+                  <div class="user-greeting">Welcome back,</div>
+                  <div class="user-name">Mr. Dindu</div>
+                </div>
+              </div>
+              <div class="font-size-adjust" id="btn-zoom" title="Increase Text Size">A+</div>
+            </div>
+
+            <!-- Big Alert Banner -->
+            <div class="emergency-banner" id="btn-emergency">
+              <span class="eb-icon">🚨</span>
+              <div>
+                <div class="eb-title">Emergency SOS</div>
+                <div class="eb-desc">Tap to alert your caregiver</div>
+              </div>
+            </div>
+
+            <!-- Today's Medication Checklist -->
+            <div class="section-label">Medications for today</div>
+            <div class="checklist">
+              <div class="task-card taken">
+                <div class="tc-time">8:00 AM</div>
+                <div class="tc-body">
+                  <div class="tc-title">Blood Pressure Pill</div>
+                  <div class="tc-meta">1 Tablet · Before food</div>
+                </div>
+                <div class="tc-checkbox">✓</div>
+              </div>
+
+              <div class="task-card" id="task-noon">
+                <div class="tc-time">1:00 PM</div>
+                <div class="tc-body">
+                  <div class="tc-title">Calcium Supplement</div>
+                  <div class="tc-meta">1 Capsule · After food</div>
+                </div>
+                <div class="tc-checkbox" id="btn-take-noon">Tap to Take</div>
+              </div>
+
+              <div class="task-card">
+                <div class="tc-time">8:00 PM</div>
+                <div class="tc-body">
+                  <div class="tc-title">Cholesterol Control</div>
+                  <div class="tc-meta">1 Tablet · Before bed</div>
+                </div>
+                <div class="tc-checkbox-disabled">Pending</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen: Caregiver Chat -->
+          <div class="app-screen" id="screen-caregiver">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="care-header">
+              <div class="care-avatar">👩‍⚕️</div>
+              <div>
+                <h3 class="care-name">Dr. Priya (Caregiver)</h3>
+                <p class="care-status">● Online · Active Now</p>
+              </div>
+            </div>
+            
+            <div class="chat-container">
+              <div class="chat-msg system">Today's Check-in Complete</div>
+              <div class="chat-msg caregiver">Hi Mr. Dindu, did you take your morning blood pressure medication?</div>
+              <div class="chat-msg patient">Yes, I took it at 8:00 AM today. Feel good!</div>
+              <div class="chat-msg caregiver">Excellent. I've scheduled your next routine checkup for Tuesday.</div>
+            </div>
+            <div class="chat-input-row">
+              <input type="text" placeholder="Type a message..." value="Thank you doctor" readonly/>
+              <button class="btn-chat-send">➔</button>
+            </div>
+          </div>
+
+          <!-- Screen: SOS Mode Active -->
+          <div class="app-screen" id="screen-sos">
+            <div class="sos-overlay">
+              <div class="sos-icon-pulse">🚨</div>
+              <h2 class="sos-title">SOS Alert Sent!</h2>
+              <p class="sos-desc">We are notifying Dr. Priya and sending your live location. Calling emergency contacts now...</p>
+              <div class="sos-timer" id="sos-countdown">10</div>
+              <button class="btn-cancel-sos" id="btn-cancel-sos">Cancel (False Alarm)</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+          <div class="bnav-item active" id="bnav-tasks"><div class="bnav-icon">📋</div><div class="bnav-label">Daily</div></div>
+          <div class="bnav-item" id="bnav-chat"><div class="bnav-icon">💬</div><div class="bnav-label">Caregiver</div></div>
+          <div class="bnav-item" id="bnav-sos-nav"><div class="bnav-icon">🚨</div><div class="bnav-label">SOS</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Details -->
+  <section class="case-details">
+    <div class="case-grid">
+      <div class="case-block">
+        <div class="cb-icon">👁️</div>
+        <h3>Accessibility Focus</h3>
+        <p>Designed with WCAG 2.1 AAA standards. Features high-contrast color styling, large touch targets (minimum 48dp), adjustable text size, and simple workflows to benefit elderly users with visual/motor constraints.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">🤝</div>
+        <h3>Caregiver Coordination</h3>
+        <p>Combines self-care tracking with external caregiver oversight. Any missed tasks or emergency triggers alert the designated family caregiver or medical team instantly via automated SMS/Push triggers.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-footer">
+    <a href="finflow-app.html" class="btn-next">Next Project: FinFlow App →</a>
+    <a href="index.html" class="btn-back-sm">← Back to Portfolio</a>
+  </div>
+
+  <script src="js/medsync.js"></script>
+</body>
+</html>

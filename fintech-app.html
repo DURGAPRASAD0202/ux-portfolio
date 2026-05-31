@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeoWallet – Fintech App UI/UX Case Study</title>
+  <meta name="description" content="Interactive prototype of NeoWallet, a premium fintech mobile app with portfolio tracking, transactions, and investments."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/fintech.css"/>
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Back link -->
+  <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+  <!-- Case Study Header -->
+  <header class="case-header">
+    <div class="case-tag">Mobile App – iOS & Android</div>
+    <h1 class="case-title">NeoWallet</h1>
+    <p class="case-sub">A next-gen personal finance & micro-investing app designed for Gen-Z users. Featuring real-time portfolio tracking, instant transactions, and intelligent spending insights — all wrapped in a sleek dark-mode interface.</p>
+    <div class="case-meta">
+      <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">UI/UX Designer</span></div>
+      <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, Protopie</span></div>
+      <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">iOS & Android</span></div>
+      <div class="meta-item"><span class="meta-label">Type</span><span class="meta-val">Mobile App</span></div>
+    </div>
+  </header>
+
+  <!-- Interactive App Simulator -->
+  <section class="simulator-section">
+    <div class="simulator-label">Interactive Prototype</div>
+    <div class="simulator-wrapper">
+      <!-- Phone Shell -->
+      <div class="phone-shell">
+        <div class="phone-notch"></div>
+        <div class="phone-screen" id="app-screen">
+
+          <!-- Screen: Dashboard -->
+          <div class="app-screen active" id="screen-dashboard">
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons"><span>▌▌▌</span><span>WiFi</span><span>🔋</span></div>
+            </div>
+            <div class="app-header">
+              <div class="user-info">
+                <div class="user-avatar"></div>
+                <div>
+                  <div class="user-greeting">Good morning 👋</div>
+                  <div class="user-name">DURGAPRASAD DINDU</div>
+                </div>
+              </div>
+              <div class="notif-btn">🔔</div>
+            </div>
+            <div class="balance-card">
+              <div class="balance-label">Total Portfolio Value</div>
+              <div class="balance-amount">₹2,45,800</div>
+              <div class="balance-change positive">▲ +₹7,240 (3.2%) this month</div>
+              <div class="mini-chart">
+                <svg viewBox="0 0 260 60" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" style="stop-color:#00f5a0"/>
+                      <stop offset="100%" style="stop-color:#00d9f5"/>
+                    </linearGradient>
+                    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" style="stop-color:rgba(0,245,160,0.2)"/>
+                      <stop offset="100%" style="stop-color:rgba(0,245,160,0)"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,50 C30,40 50,45 80,30 C110,15 130,22 160,10 C190,2 220,12 260,8 L260,60 L0,60 Z" fill="url(#bg)"/>
+                  <polyline points="0,50 40,42 80,30 120,18 160,10 200,14 260,8" fill="none" stroke="url(#cg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="quick-actions">
+              <div class="qa-btn" id="qa-send"><div class="qa-icon">💸</div><div class="qa-label">Send</div></div>
+              <div class="qa-btn" id="qa-receive"><div class="qa-icon">📥</div><div class="qa-label">Receive</div></div>
+              <div class="qa-btn" id="qa-invest"><div class="qa-icon">📈</div><div class="qa-label">Invest</div></div>
+              <div class="qa-btn" id="qa-scan"><div class="qa-icon">⚡</div><div class="qa-label">Pay</div></div>
+            </div>
+            <div class="section-label">Recent Transactions</div>
+            <div class="transactions">
+              <div class="txn"><div class="txn-icon food">🍔</div><div class="txn-info"><div class="txn-name">Swiggy</div><div class="txn-date">Today, 12:30 PM</div></div><div class="txn-amount debit">-₹349</div></div>
+              <div class="txn"><div class="txn-icon credit">💰</div><div class="txn-info"><div class="txn-name">Salary Credit</div><div class="txn-date">Yesterday, 9:00 AM</div></div><div class="txn-amount credit">+₹45,000</div></div>
+              <div class="txn"><div class="txn-icon shop">🛍️</div><div class="txn-info"><div class="txn-name">Amazon</div><div class="txn-date">28 May, 3:45 PM</div></div><div class="txn-amount debit">-₹1,299</div></div>
+            </div>
+          </div>
+
+          <!-- Screen: Investments -->
+          <div class="app-screen" id="screen-invest">
+            <div class="status-bar"><span>9:41</span><div class="status-icons"><span>▌▌▌</span></div></div>
+            <div class="invest-header"><h2 class="invest-title">Investments</h2><div class="invest-sub">Portfolio Performance</div></div>
+            <div class="invest-summary">
+              <div class="invest-val">₹1,23,500</div>
+              <div class="invest-gain positive">+₹8,200 (7.1%) overall</div>
+            </div>
+            <div class="big-chart">
+              <div class="chart-tabs">
+                <button class="ctab active" id="ct-1w">1W</button>
+                <button class="ctab" id="ct-1m">1M</button>
+                <button class="ctab" id="ct-3m">3M</button>
+                <button class="ctab" id="ct-1y">1Y</button>
+              </div>
+              <svg viewBox="0 0 260 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100px;">
+                <defs>
+                  <linearGradient id="cg2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#00f5a0"/><stop offset="100%" style="stop-color:#00d9f5"/></linearGradient>
+                  <linearGradient id="bg2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:rgba(0,245,160,0.15)"/><stop offset="100%" style="stop-color:rgba(0,245,160,0)"/></linearGradient>
+                </defs>
+                <path d="M0,80 C40,70 60,75 90,55 C120,35 140,45 170,25 C200,5 230,20 260,15 L260,100 L0,100 Z" fill="url(#bg2)"/>
+                <polyline points="0,80 40,72 80,58 120,40 160,25 200,20 260,15" fill="none" stroke="url(#cg2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="260" cy="15" r="4" fill="#00f5a0"/>
+              </svg>
+            </div>
+            <div class="section-label">Holdings</div>
+            <div class="holdings">
+              <div class="holding"><div class="holding-logo" style="background:linear-gradient(135deg,#ff6b35,#f7c59f)">R</div><div class="holding-info"><div class="holding-name">Reliance Ind.</div><div class="holding-qty">12 shares · NSE</div></div><div class="holding-val"><div class="hval">₹32,400</div><div class="hchange positive">+4.2%</div></div></div>
+              <div class="holding"><div class="holding-logo" style="background:linear-gradient(135deg,#1877f2,#42b0ff)">I</div><div class="holding-info"><div class="holding-name">Infosys</div><div class="holding-qty">8 shares · NSE</div></div><div class="holding-val"><div class="hval">₹18,600</div><div class="hchange positive">+2.8%</div></div></div>
+              <div class="holding"><div class="holding-logo" style="background:linear-gradient(135deg,#a78bfa,#7c3aed)">T</div><div class="holding-info"><div class="holding-name">TCS</div><div class="holding-qty">5 shares · NSE</div></div><div class="holding-val"><div class="hval">₹21,000</div><div class="hchange negative">-1.1%</div></div></div>
+            </div>
+          </div>
+
+          <!-- Screen: Profile -->
+          <div class="app-screen" id="screen-profile">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="profile-top">
+              <div class="profile-avatar-lg"></div>
+              <div class="profile-name-lg">DURGAPRASAD DINDU</div>
+              <div class="profile-handle">@durgaprasaddindu · Hyderabad</div>
+              <div class="profile-level">
+                <span class="level-badge">⭐ Gold Member</span>
+              </div>
+            </div>
+            <div class="profile-stats">
+              <div class="ps"><div class="ps-num">₹2.4L</div><div class="ps-lbl">Portfolio</div></div>
+              <div class="ps"><div class="ps-num">48</div><div class="ps-lbl">Transactions</div></div>
+              <div class="ps"><div class="ps-num">3</div><div class="ps-lbl">Holdings</div></div>
+            </div>
+            <div class="profile-menu">
+              <div class="pm-item"><span>🔐</span><span>Security & Privacy</span><span>›</span></div>
+              <div class="pm-item"><span>🔔</span><span>Notifications</span><span>›</span></div>
+              <div class="pm-item"><span>🎨</span><span>Appearance</span><span>›</span></div>
+              <div class="pm-item"><span>💳</span><span>Linked Cards</span><span>›</span></div>
+              <div class="pm-item"><span>🆘</span><span>Help & Support</span><span>›</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+          <div class="bnav-item active" data-screen="dashboard"><div class="bnav-icon">🏠</div><div class="bnav-label">Home</div></div>
+          <div class="bnav-item" data-screen="invest"><div class="bnav-icon">📈</div><div class="bnav-label">Invest</div></div>
+          <div class="bnav-item" data-screen="profile"><div class="bnav-icon">👤</div><div class="bnav-label">Profile</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Details -->
+  <section class="case-details">
+    <div class="case-grid">
+      <div class="case-block">
+        <div class="cb-icon">🎯</div>
+        <h3>Problem Statement</h3>
+        <p>Young Indian professionals lack a unified, intuitive tool to simultaneously manage day-to-day spending and grow their wealth through investments — leading to financial fragmentation and missed opportunities.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">🧠</div>
+        <h3>Research Insights</h3>
+        <p>User interviews with 20+ Gen-Z professionals revealed: 78% found existing apps too cluttered, 65% wanted visual spending summaries, and 82% wanted integrated micro-investing with as little as ₹100.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">✨</div>
+        <h3>Design Solution</h3>
+        <p>A unified fintech dashboard using a dark glassmorphism design system. Three core screens: Home (spending + balance), Invest (portfolio + charts), and Profile. Prioritized clarity, speed, and visual hierarchy.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">📐</div>
+        <h3>Design System</h3>
+        <p>Built atomic components: a token-based color system (dark bg + neon teal/cyan accents), Outfit typography scale, 8px spacing grid, and reusable card, chip, and navigation components.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-footer">
+    <a href="smarthome-dashboard.html" class="btn-next">Next Project: HavenIQ Dashboard →</a>
+    <a href="index.html" class="btn-back-sm">← Back to Portfolio</a>
+  </div>
+
+  <script src="js/fintech.js"></script>
+</body>
+</html>

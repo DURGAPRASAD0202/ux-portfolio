@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HavenIQ – Smart Home Dashboard UI/UX Case Study</title>
+  <meta name="description" content="Interactive Smart Home IoT web dashboard prototype with device controls, energy analytics, and glassmorphism design."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/smarthome.css"/>
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+  <!-- Case Header -->
+  <header class="case-header">
+    <div class="case-tag">Web App – Responsive Dashboard</div>
+    <h1 class="case-title">HavenIQ</h1>
+    <p class="case-sub">A premium IoT smart home control panel. Manage all connected devices, monitor energy usage, set automations, and create ambient room moods — all from a single, beautiful, real-time web dashboard.</p>
+    <div class="case-meta">
+      <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">UI/UX Designer</span></div>
+      <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, Framer</span></div>
+      <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">Responsive Web</span></div>
+      <div class="meta-item"><span class="meta-label">Type</span><span class="meta-val">Web Dashboard</span></div>
+    </div>
+  </header>
+
+  <!-- Interactive Dashboard Prototype -->
+  <section class="proto-section">
+    <div class="proto-label">Interactive Prototype</div>
+    <div class="dashboard-shell">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          <span class="logo-icon">🏠</span>
+          <span class="logo-text">HavenIQ</span>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="snav-item active" data-tab="overview" id="nav-overview">
+            <span class="snav-icon">⊞</span><span class="snav-label">Overview</span>
+          </div>
+          <div class="snav-item" data-tab="devices" id="nav-devices">
+            <span class="snav-icon">💡</span><span class="snav-label">Devices</span>
+          </div>
+          <div class="snav-item" data-tab="energy" id="nav-energy">
+            <span class="snav-icon">⚡</span><span class="snav-label">Energy</span>
+          </div>
+          <div class="snav-item" data-tab="scenes" id="nav-scenes">
+            <span class="snav-icon">🎭</span><span class="snav-label">Scenes</span>
+          </div>
+        </nav>
+        <div class="sidebar-user">
+          <div class="su-avatar"></div>
+          <div class="su-info">
+            <div class="su-name">Durgaprasad's Home</div>
+            <div class="su-status"><span class="status-dot"></span> All systems on</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="dash-main">
+
+        <!-- Overview Tab -->
+        <div class="tab-panel active" id="tab-overview">
+          <div class="dash-topbar">
+            <div>
+              <h2 class="dash-title">Good Evening, Durgaprasad 🌙</h2>
+              <div class="dash-sub">Friday, 30 May · 9:45 PM · Hyderabad</div>
+            </div>
+            <div class="topbar-right">
+              <div class="weather-chip">🌤️ 28°C · Clear</div>
+              <div class="notif-chip">🔔 3</div>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <!-- Device Cards Row -->
+            <div class="device-card" id="dc-lights">
+              <div class="dc-header">
+                <span class="dc-icon">💡</span>
+                <div class="toggle-switch on" id="toggle-lights"></div>
+              </div>
+              <div class="dc-name">Living Room Lights</div>
+              <div class="dc-detail">Brightness · 75%</div>
+              <div class="brightness-slider"><div class="bs-fill" style="width:75%"></div></div>
+            </div>
+            <div class="device-card" id="dc-ac">
+              <div class="dc-header">
+                <span class="dc-icon">❄️</span>
+                <div class="toggle-switch on" id="toggle-ac"></div>
+              </div>
+              <div class="dc-name">Air Conditioner</div>
+              <div class="dc-detail">22°C · Cool Mode</div>
+              <div class="temp-display"><span class="temp-dec">−</span><span class="temp-val" id="temp-val">22</span>°C<span class="temp-inc">+</span></div>
+            </div>
+            <div class="device-card" id="dc-lock">
+              <div class="dc-header">
+                <span class="dc-icon" id="lock-icon">🔒</span>
+                <div class="toggle-switch on" id="toggle-lock"></div>
+              </div>
+              <div class="dc-name">Front Door Lock</div>
+              <div class="dc-detail" id="lock-detail">Locked · Secure</div>
+            </div>
+            <div class="device-card" id="dc-tv">
+              <div class="dc-header">
+                <span class="dc-icon">📺</span>
+                <div class="toggle-switch" id="toggle-tv"></div>
+              </div>
+              <div class="dc-name">Smart TV</div>
+              <div class="dc-detail">Standby</div>
+            </div>
+            <div class="device-card" id="dc-fan">
+              <div class="dc-header">
+                <span class="dc-icon">💨</span>
+                <div class="toggle-switch on" id="toggle-fan"></div>
+              </div>
+              <div class="dc-name">Ceiling Fan</div>
+              <div class="dc-detail">Speed 3 · Medium</div>
+            </div>
+            <div class="device-card" id="dc-cam">
+              <div class="dc-header">
+                <span class="dc-icon">📷</span>
+                <div class="toggle-switch on" id="toggle-cam"></div>
+              </div>
+              <div class="dc-name">Security Camera</div>
+              <div class="dc-detail">Recording · 1080p</div>
+            </div>
+          </div>
+
+          <!-- Energy + Quick Stats Row -->
+          <div class="stats-row">
+            <div class="stat-block">
+              <div class="stat-icon">⚡</div>
+              <div class="stat-info">
+                <div class="stat-val">3.2 <span class="stat-unit">kWh</span></div>
+                <div class="stat-lbl">Today's Usage</div>
+              </div>
+              <div class="stat-trend positive">↓ 12% vs avg</div>
+            </div>
+            <div class="stat-block">
+              <div class="stat-icon">💧</div>
+              <div class="stat-info">
+                <div class="stat-val">142 <span class="stat-unit">L</span></div>
+                <div class="stat-lbl">Water Used</div>
+              </div>
+              <div class="stat-trend">Normal</div>
+            </div>
+            <div class="stat-block">
+              <div class="stat-icon">🌡️</div>
+              <div class="stat-info">
+                <div class="stat-val">24 <span class="stat-unit">°C</span></div>
+                <div class="stat-lbl">Indoor Temp</div>
+              </div>
+              <div class="stat-trend positive">Comfortable</div>
+            </div>
+            <div class="stat-block">
+              <div class="stat-icon">🌿</div>
+              <div class="stat-info">
+                <div class="stat-val">68 <span class="stat-unit">AQI</span></div>
+                <div class="stat-lbl">Air Quality</div>
+              </div>
+              <div class="stat-trend positive">Good</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Devices Tab -->
+        <div class="tab-panel" id="tab-devices">
+          <div class="dash-topbar">
+            <div><h2 class="dash-title">All Devices</h2><div class="dash-sub">6 connected · 5 active</div></div>
+            <div class="topbar-right"><div class="weather-chip">+ Add Device</div></div>
+          </div>
+          <div class="devices-list">
+            <div class="dlist-item"><span class="dl-icon">💡</span><div class="dl-info"><div class="dl-name">Living Room Lights</div><div class="dl-loc">Living Room</div></div><div class="dl-status on">ON</div><div class="toggle-switch on dl-toggle"></div></div>
+            <div class="dlist-item"><span class="dl-icon">❄️</span><div class="dl-info"><div class="dl-name">Air Conditioner</div><div class="dl-loc">Bedroom · 22°C</div></div><div class="dl-status on">ON</div><div class="toggle-switch on dl-toggle"></div></div>
+            <div class="dlist-item"><span class="dl-icon">🔒</span><div class="dl-info"><div class="dl-name">Front Door Lock</div><div class="dl-loc">Entrance</div></div><div class="dl-status on">LOCKED</div><div class="toggle-switch on dl-toggle"></div></div>
+            <div class="dlist-item"><span class="dl-icon">📺</span><div class="dl-info"><div class="dl-name">Smart TV</div><div class="dl-loc">Living Room</div></div><div class="dl-status off">OFF</div><div class="toggle-switch dl-toggle"></div></div>
+            <div class="dlist-item"><span class="dl-icon">💨</span><div class="dl-info"><div class="dl-name">Ceiling Fan</div><div class="dl-loc">Bedroom · Speed 3</div></div><div class="dl-status on">ON</div><div class="toggle-switch on dl-toggle"></div></div>
+            <div class="dlist-item"><span class="dl-icon">📷</span><div class="dl-info"><div class="dl-name">Security Camera</div><div class="dl-loc">Front Door</div></div><div class="dl-status on">LIVE</div><div class="toggle-switch on dl-toggle"></div></div>
+          </div>
+        </div>
+
+        <!-- Energy Tab -->
+        <div class="tab-panel" id="tab-energy">
+          <div class="dash-topbar">
+            <div><h2 class="dash-title">Energy Analytics</h2><div class="dash-sub">Real-time consumption tracking</div></div>
+          </div>
+          <div class="energy-chart-card">
+            <div class="ecc-header">
+              <span>Weekly Usage (kWh)</span>
+              <div class="ecc-tabs">
+                <button class="etab active">Week</button>
+                <button class="etab">Month</button>
+              </div>
+            </div>
+            <div class="bar-chart">
+              <div class="bar-group"><div class="bar" style="height:60%"><div class="bar-fill"></div></div><div class="bar-label">Mon</div></div>
+              <div class="bar-group"><div class="bar" style="height:45%"><div class="bar-fill"></div></div><div class="bar-label">Tue</div></div>
+              <div class="bar-group"><div class="bar" style="height:75%"><div class="bar-fill"></div></div><div class="bar-label">Wed</div></div>
+              <div class="bar-group"><div class="bar" style="height:50%"><div class="bar-fill"></div></div><div class="bar-label">Thu</div></div>
+              <div class="bar-group"><div class="bar" style="height:40%"><div class="bar-fill amber"></div></div><div class="bar-label">Fri</div></div>
+              <div class="bar-group"><div class="bar" style="height:0%"><div class="bar-fill"></div></div><div class="bar-label">Sat</div></div>
+              <div class="bar-group"><div class="bar" style="height:0%"><div class="bar-fill"></div></div><div class="bar-label">Sun</div></div>
+            </div>
+          </div>
+          <div class="energy-breakdown">
+            <div class="eb-item"><div class="eb-icon" style="background:rgba(245,166,35,0.15)">❄️</div><div class="eb-info"><div class="eb-name">AC</div><div class="eb-bar"><div class="eb-fill" style="width:68%;background:#f5a623"></div></div></div><div class="eb-val">1.8 kWh</div></div>
+            <div class="eb-item"><div class="eb-icon" style="background:rgba(0,245,160,0.1)">💡</div><div class="eb-info"><div class="eb-name">Lights</div><div class="eb-bar"><div class="eb-fill" style="width:30%;background:#00f5a0"></div></div></div><div class="eb-val">0.8 kWh</div></div>
+            <div class="eb-item"><div class="eb-icon" style="background:rgba(0,217,245,0.1)">📺</div><div class="eb-info"><div class="eb-name">TV</div><div class="eb-bar"><div class="eb-fill" style="width:10%;background:#00d9f5"></div></div></div><div class="eb-val">0.2 kWh</div></div>
+            <div class="eb-item"><div class="eb-icon" style="background:rgba(167,139,250,0.1)">📷</div><div class="eb-info"><div class="eb-name">Camera</div><div class="eb-bar"><div class="eb-fill" style="width:15%;background:#a78bfa"></div></div></div><div class="eb-val">0.4 kWh</div></div>
+          </div>
+        </div>
+
+        <!-- Scenes Tab -->
+        <div class="tab-panel" id="tab-scenes">
+          <div class="dash-topbar"><div><h2 class="dash-title">Scenes & Automations</h2><div class="dash-sub">Tap a scene to activate it instantly</div></div></div>
+          <div class="scenes-grid">
+            <div class="scene-card" id="scene-morning"><div class="sc-icon">🌅</div><div class="sc-name">Good Morning</div><div class="sc-desc">Curtains open, lights warm white, AC 24°C</div><div class="sc-badge">Ready</div></div>
+            <div class="scene-card active-scene" id="scene-night"><div class="sc-icon">🌙</div><div class="sc-name">Night Mode</div><div class="sc-desc">Dim lights, lock doors, fan on, AC 22°C</div><div class="sc-badge active">Active</div></div>
+            <div class="scene-card" id="scene-movie"><div class="sc-icon">🎬</div><div class="sc-name">Movie Night</div><div class="sc-desc">TV on, lights dim, AC 23°C, fan off</div><div class="sc-badge">Ready</div></div>
+            <div class="scene-card" id="scene-away"><div class="sc-icon">🚗</div><div class="sc-name">Away Mode</div><div class="sc-desc">All off, lock doors, cameras recording</div><div class="sc-badge">Ready</div></div>
+            <div class="scene-card" id="scene-focus"><div class="sc-icon">💼</div><div class="sc-name">Work From Home</div><div class="sc-desc">Cool lighting, AC 21°C, DND on</div><div class="sc-badge">Ready</div></div>
+            <div class="scene-card" id="scene-party"><div class="sc-icon">🎉</div><div class="sc-name">Party Mode</div><div class="sc-desc">Colorful lights, TV on, unlocked</div><div class="sc-badge">Ready</div></div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </section>
+
+  <!-- Case Study Details -->
+  <section class="case-details">
+    <div class="case-grid">
+      <div class="case-block">
+        <div class="cb-icon">🎯</div>
+        <h3>Problem Statement</h3>
+        <p>Existing smart home apps are fragmented — users need multiple apps to control lights, AC, locks, and cameras. HavenIQ unifies everything into a single, cohesive, real-time dashboard built for clarity and speed.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">🧠</div>
+        <h3>Research Insights</h3>
+        <p>Testing 15 homeowners revealed: 87% wanted one-screen device overview, 73% wanted energy tracking per device, and 91% loved the idea of one-tap "scenes" that set multiple devices simultaneously.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">✨</div>
+        <h3>Design Solution</h3>
+        <p>A dark glassmorphism dashboard with an amber accent palette for warmth. Four contextual tabs (Overview, Devices, Energy, Scenes) keep the UI organized without overwhelming the user.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">📐</div>
+        <h3>Design System</h3>
+        <p>Built with CSS Grid + Flexbox based responsive layout, HSL-tokenized amber/warm color palette, interactive toggle components, animated bar charts, and a fully responsive sidebar-to-bottom-nav mobile adaptation.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-footer">
+    <a href="fintech-app.html" class="btn-prev">← View Fintech App Project</a>
+    <a href="index.html" class="btn-back-sm">Back to Portfolio</a>
+  </div>
+
+  <script src="js/smarthome.js"></script>
+</body>
+</html>

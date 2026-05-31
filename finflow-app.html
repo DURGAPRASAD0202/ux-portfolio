@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FinFlow – Gamified Micro-Investing UI/UX Case Study</title>
+  <meta name="description" content="FinFlow: A trendy, gamified micro-investing and expense-splitting app targeting Gen-Z and college students."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/finflow.css"/>
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Back link -->
+  <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+  <!-- Case Study Header -->
+  <header class="case-header">
+    <div class="case-tag">Mobile App – Gen-Z Fintech</div>
+    <h1 class="case-title">FinFlow</h1>
+    <p class="case-sub">A gamified personal finance, micro-investing, and expense-splitting app for college students. Save loose change, split campus lunch bills instantly, and level up your financial score through interactive quests.</p>
+    <div class="case-meta">
+      <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Lead UX Designer</span></div>
+      <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, Framer</span></div>
+      <div class="meta-item"><span class="meta-label">Target Audience</span><span class="meta-val">Gen-Z / Students</span></div>
+      <div class="meta-item"><span class="meta-label">Type</span><span class="meta-val">Mobile App Simulator</span></div>
+    </div>
+  </header>
+
+  <!-- Interactive App Simulator -->
+  <section class="simulator-section">
+    <div class="simulator-label">Interactive Prototype</div>
+    <div class="simulator-wrapper">
+      <!-- Phone Shell -->
+      <div class="phone-shell">
+        <div class="phone-notch"></div>
+        <div class="phone-screen" id="app-screen">
+
+          <!-- Screen: Home Dashboard -->
+          <div class="app-screen active" id="screen-home">
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons"><span>▌▌▌</span><span>5G</span><span>🔋</span></div>
+            </div>
+            
+            <div class="app-header">
+              <div class="user-info">
+                <div class="avatar-ring">⚡</div>
+                <div>
+                  <div class="greeting">Yo, Durgaprasad!</div>
+                  <div class="level-badge">LVL 4 · Saving Guru</div>
+                </div>
+              </div>
+              <div class="badge-count">🔥 7 Day Streak</div>
+            </div>
+
+            <!-- Gamified Score Widget -->
+            <div class="score-card">
+              <div class="score-lbl">Financial Health Score</div>
+              <div class="score-val-row">
+                <span class="score-num">840</span>
+                <span class="score-grade">Excellent</span>
+              </div>
+              <div class="score-progress"><div class="sp-fill" style="width:84%"></div></div>
+              <div class="roundup-card">
+                <div class="rc-info">
+                  <div class="rc-title">Spare Change Round-up</div>
+                  <div class="rc-desc">Saved ₹42 this week automatically</div>
+                </div>
+                <div class="toggle-switch on" id="toggle-roundup"></div>
+              </div>
+            </div>
+
+            <!-- Quick Options -->
+            <div class="grid-options">
+              <div class="grid-opt" id="opt-split">
+                <div class="opt-icon">🍕</div>
+                <div class="opt-title">Split Bill</div>
+              </div>
+              <div class="grid-opt" id="opt-quests">
+                <div class="opt-icon">🏆</div>
+                <div class="opt-title">Savings Quests</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen: Split Bill View -->
+          <div class="app-screen" id="screen-split">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="screen-back" id="btn-back-home">← Back</div>
+            <h3 class="screen-title">Split Campus Bill</h3>
+            
+            <div class="split-card">
+              <div class="sc-label">Total Bill Amount</div>
+              <div class="sc-amount-input">
+                <span class="currency">₹</span>
+                <input type="number" value="1200" id="bill-input" />
+              </div>
+              <div class="split-members">
+                <div class="member selected"><span>Durgaprasad</span></div>
+                <div class="member selected"><span>Rohan</span></div>
+                <div class="member selected"><span>Sneha</span></div>
+                <div class="member" id="add-member">+ Add</div>
+              </div>
+              <div class="split-summary">
+                <div class="ss-row"><span>Per Person Share (3 splitters):</span><span class="ss-share" id="person-share">₹400</span></div>
+              </div>
+              <button class="btn-primary-action" id="btn-request-split">Request Split via UPI</button>
+            </div>
+          </div>
+
+          <!-- Screen: Quests View -->
+          <div class="app-screen" id="screen-quests">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="screen-back" id="btn-back-home-q">← Back</div>
+            <h3 class="screen-title">Savings Quests</h3>
+            <p class="screen-sub">Complete daily tasks to unlock scratch cards and micro-rewards.</p>
+
+            <div class="quest-list">
+              <div class="quest-item done">
+                <div class="qi-icon">💧</div>
+                <div class="qi-body">
+                  <div class="qi-title">Keep it Flowing</div>
+                  <div class="qi-desc">Save at least ₹500 via auto round-up</div>
+                </div>
+                <div class="qi-badge">Completed</div>
+              </div>
+              <div class="quest-item" id="qi-lunch">
+                <div class="qi-icon">🥪</div>
+                <div class="qi-body">
+                  <div class="qi-title">Brownbag Lunch</div>
+                  <div class="qi-desc">Cook lunch instead of eating out today</div>
+                </div>
+                <button class="qi-claim" id="btn-claim-lunch">Verify & Claim</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+          <div class="bnav-item active" id="bnav-home"><div class="bnav-icon">⚡</div><div class="bnav-label">Flow</div></div>
+          <div class="bnav-item" id="bnav-split"><div class="bnav-icon">🍕</div><div class="bnav-label">Split</div></div>
+          <div class="bnav-item" id="bnav-quests"><div class="bnav-icon">🏆</div><div class="bnav-label">Quests</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Details -->
+  <section class="case-details">
+    <div class="case-grid">
+      <div class="case-block">
+        <div class="cb-icon">🎮</div>
+        <h3>Gamified Micro-Savings</h3>
+        <p>Instead of traditional dry bank portals, FinFlow leverages reward loops, leveling systems, and saving streaks to keep college students engaged. Savings are auto-invested into low-risk mutual funds.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">💸</div>
+        <h3>UPI Integrated Splits</h3>
+        <p>A frictionless bill-split experience with UPI linking. Students can split canteen or hostel room bills instantly and trigger automated collection notifications directly inside the app.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-footer">
+    <a href="namma-transit.html" class="btn-next">Next Project: Namma Transit →</a>
+    <a href="index.html" class="btn-back-sm">← Back to Portfolio</a>
+  </div>
+
+  <script src="js/finflow.js"></script>
+</body>
+</html>

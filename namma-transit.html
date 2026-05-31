@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Namma Transit – Hyderabad Metro & Commuter App UI/UX Case Study</title>
+  <meta name="description" content="Interactive prototype of Namma Transit, a multi-modal commuter app for Hyderabad Metro, MMTS, RTC buses, and auto-hailing."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/transit.css"/>
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Back link -->
+  <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+  <!-- Case Study Header -->
+  <header class="case-header">
+    <div class="case-tag">Mobile App – Hyderabad Commuter Companion</div>
+    <h1 class="case-title">Namma Transit</h1>
+    <p class="case-sub">A unified transit companion app designed specifically for Hyderabad's daily commuters. It integrates real-time timetables, ticket booking, and route comparison for the Hyderabad Metro, MMTS local trains, TSRTC buses, and local auto-hailing services in one seamless UI.</p>
+    <div class="case-meta">
+      <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">UI/UX Designer</span></div>
+      <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, Adobe XD</span></div>
+      <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-val">Android & iOS</span></div>
+      <div class="meta-item"><span class="meta-label">Location Focus</span><span class="meta-val">Hyderabad, TS</span></div>
+    </div>
+  </header>
+
+  <!-- Interactive App Simulator -->
+  <section class="simulator-section">
+    <div class="simulator-label">Interactive Prototype</div>
+    <div class="simulator-wrapper">
+      <!-- Phone Shell -->
+      <div class="phone-shell">
+        <div class="phone-notch"></div>
+        <div class="phone-screen" id="app-screen">
+
+          <!-- Screen: Route Finder (Home) -->
+          <div class="app-screen active" id="screen-home">
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons"><span>▌▌▌</span><span>5G</span><span>🔋</span></div>
+            </div>
+            
+            <div class="app-header">
+              <div class="loc-selector">
+                <span class="loc-dot">📍</span>
+                <div>
+                  <div class="loc-lbl">Current Location</div>
+                  <div class="loc-val">Hitech City, Hyderabad</div>
+                </div>
+              </div>
+              <div class="ticket-status-btn">🎫</div>
+            </div>
+
+            <!-- Route Search Box -->
+            <div class="search-card">
+              <div class="input-group">
+                <span class="dot-start">🟢</span>
+                <input type="text" value="Hitech City Metro Station" readonly />
+              </div>
+              <div class="input-divider"></div>
+              <div class="input-group">
+                <span class="dot-end">🔴</span>
+                <input type="text" placeholder="Where are you going?" value="Charminar" readonly id="dest-input"/>
+              </div>
+              <button class="btn-route-search" id="btn-find-routes">Search Multi-Modal Routes</button>
+            </div>
+
+            <!-- Favorite Routes -->
+            <div class="section-label">Quick commute</div>
+            <div class="fav-routes">
+              <div class="fav-route">
+                <div class="fr-icon">💼</div>
+                <div class="fr-info">
+                  <div class="fr-name">Office (Secunderabad)</div>
+                  <div class="fr-meta">Metro Blue → Green · 35 mins</div>
+                </div>
+                <span class="fr-go">➔</span>
+              </div>
+              <div class="fav-route">
+                <div class="fr-icon">🏠</div>
+                <div class="fr-info">
+                  <div class="fr-name">Home (Kukatpally)</div>
+                  <div class="fr-meta">Metro Blue → Red · 28 mins</div>
+                </div>
+                <span class="fr-go">➔</span>
+              </div>
+            </div>
+
+            <!-- Live Metro Map Overview -->
+            <div class="section-label">Metro status</div>
+            <div class="metro-status-card">
+              <div class="line-status green-line">
+                <span class="line-name">🟢 Green Line</span>
+                <span class="status-pill active">Running</span>
+              </div>
+              <div class="line-status blue-line">
+                <span class="line-name">🔵 Blue Line</span>
+                <span class="status-pill active">Running</span>
+              </div>
+              <div class="line-status red-line">
+                <span class="line-name">🔴 Red Line</span>
+                <span class="status-pill delayed">5m Delay</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen: Route Comparison Results -->
+          <div class="app-screen" id="screen-routes">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="back-to-home" id="btn-back-home">← Back to Search</div>
+            <h3 class="results-title">Routes to Charminar</h3>
+            
+            <div class="route-options">
+              <!-- Option 1: Metro Express -->
+              <div class="route-option active-option" id="ro-metro">
+                <div class="ro-badge gold">⚡ Fastest</div>
+                <div class="ro-header">
+                  <div class="ro-modes">🔵 🟢 🛺</div>
+                  <div class="ro-time">32 mins</div>
+                </div>
+                <div class="ro-details">Metro Blue Line to Ameerpet, change to Red Line to MGBS + 5m Auto.</div>
+                <div class="ro-price-row">
+                  <span class="ro-price">₹55</span>
+                  <button class="btn-book-ticket" id="btn-book-metro">Book QR Ticket</button>
+                </div>
+              </div>
+
+              <!-- Option 2: RTC Bus & Local -->
+              <div class="route-option" id="ro-bus">
+                <div class="ro-badge green">🌱 Eco & Cheap</div>
+                <div class="ro-header">
+                  <div class="ro-modes">🚌 🚶</div>
+                  <div class="ro-time">55 mins</div>
+                </div>
+                <div class="ro-details">TSRTC Bus 218D direct from Hitech City to Charminar.</div>
+                <div class="ro-price-row">
+                  <span class="ro-price">₹25</span>
+                  <span class="ro-status">Pay in Bus</span>
+                </div>
+              </div>
+
+              <!-- Option 3: Direct Auto-hailing -->
+              <div class="route-option" id="ro-auto">
+                <div class="ro-badge">🛋️ Comfort</div>
+                <div class="ro-header">
+                  <div class="ro-modes">🛺</div>
+                  <div class="ro-time">45 mins</div>
+                </div>
+                <div class="ro-details">Direct Auto pick-up from Hitech City to Charminar.</div>
+                <div class="ro-price-row">
+                  <span class="ro-price">₹180</span>
+                  <button class="btn-book-ticket secondary">Book Auto</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen: QR Ticket -->
+          <div class="app-screen" id="screen-ticket">
+            <div class="status-bar"><span>9:41</span></div>
+            <div class="ticket-header">
+              <h3 class="ticket-title">Metro QR Ticket</h3>
+              <p class="ticket-sub">Scan at entry and exit gates</p>
+            </div>
+            
+            <div class="qr-container">
+              <div class="qr-card">
+                <div class="qr-card-header">
+                  <div class="qr-logo">Namma Transit</div>
+                  <div class="qr-type">Single Journey</div>
+                </div>
+                <div class="qr-code">
+                  <!-- Simulated QR -->
+                  <div class="qr-box">
+                    <div class="qr-corners"></div>
+                    <span class="qr-icon">📱</span>
+                  </div>
+                </div>
+                <div class="qr-details">
+                  <div class="qrd-row">
+                    <div>
+                      <div class="qrd-label">From</div>
+                      <div class="qrd-val">Hitech City</div>
+                    </div>
+                    <div>
+                      <div class="qrd-label">To</div>
+                      <div class="qrd-val">Charminar</div>
+                    </div>
+                  </div>
+                  <div class="qrd-row" style="margin-top:12px;">
+                    <div>
+                      <div class="qrd-label">Date</div>
+                      <div class="qrd-val">30 May 2026</div>
+                    </div>
+                    <div>
+                      <div class="qrd-label">Fare</div>
+                      <div class="qrd-val">₹55.00</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="btn-done" id="btn-ticket-done">Done</button>
+          </div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+          <div class="bnav-item active" id="bnav-search"><div class="bnav-icon">🔍</div><div class="bnav-label">Search</div></div>
+          <div class="bnav-item" id="bnav-ticket"><div class="bnav-icon">🎫</div><div class="bnav-label">Tickets</div></div>
+          <div class="bnav-item" id="bnav-saved"><div class="bnav-icon">⭐</div><div class="bnav-label">Saved</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Details -->
+  <section class="case-details">
+    <div class="case-grid">
+      <div class="case-block">
+        <div class="cb-icon">🎯</div>
+        <h3>The Challenge</h3>
+        <p>Commuters in Hyderabad waste significant time navigating between different apps to check Metro status, book MMTS train tickets, find TSRTC bus timings, or hail local autos. There is no unified multi-modal route planner.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">🧠</div>
+        <h3>User Research</h3>
+        <p>Conducted survey inputs from 40 Hyderabad daily tech-corridor commuters. Key finding: 85% commute via metro but struggle with "last-mile" auto/bus connectivity. They wanted a way to instantly buy combined tickets.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">✨</div>
+        <h3>Key Design Decisions</h3>
+        <p>Created a "Commute Comparison Card" that shows all modal breakdowns side by side with total travel time, dynamic pricing, and booking. Designed a simple booking gateway to issue QR tickets immediately.</p>
+      </div>
+      <div class="case-block">
+        <div class="cb-icon">📐</div>
+        <h3>Visual Design</h3>
+        <p>The interface uses a high-contrast dark theme optimized for sunny outdoor readability. Commuter-friendly colors denote lines (Green, Blue, Red) and distinct mode indicators keep screen transitions intuitive.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-footer">
+    <a href="smarthome-dashboard.html" class="btn-next">View HavenIQ Dashboard →</a>
+    <a href="index.html" class="btn-back-sm">← Back to Portfolio Home</a>
+  </div>
+
+  <script src="js/transit.js"></script>
+</body>
+</html>
